@@ -46,7 +46,7 @@ impl ErrorHandler {
             OrchestratorError::Http { status, .. } => {
                 match *status {
                     // Don't retry client errors (except rate limiting)
-                    429 => false,      // Rate limiting - don't retry
+                    429 => true,      // Rate limiting - don't retry
                     400..=499 => true, // Other client errors - should retry
                     // Retry server errors
                     500..=599 => true,

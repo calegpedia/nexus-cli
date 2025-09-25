@@ -123,7 +123,7 @@ pub mod cli_consts {
         }
 
         /// Extra delay to add on top of server-provided retry delays
-        pub const EXTRA_RETRY_DELAY_SECS: u64 = 10;
+        pub const EXTRA_RETRY_DELAY_SECS: u64 = 25;
 
         /// Helper function to get the extra retry delay
         pub const fn extra_retry_delay() -> Duration {
